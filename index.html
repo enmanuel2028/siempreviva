@@ -36,12 +36,12 @@
 <h1 class="hero__title">El aroma que<br>no se marchita</h1>
 <p class="lead">Lociones originales, de esas que hacen que te pregunten qu&eacute; te echaste.</p>
 <div class="hero__acts">
-<a class="btn btn--ir" href="#catalogo">Ver las 13 lociones</a>
+<a class="btn btn--ir" href="#catalogo">Ver las lociones</a>
 </div>
 </div>
 </div>
 
-<p class="hero__note">Marca las que te gusten y el bot&oacute;n verde me las manda por WhatsApp. Trece referencias desde $220.000, precios por frasco.</p>
+<p class="hero__note">Marca las que te gusten y el bot&oacute;n verde me las manda por WhatsApp. Precios en pesos por frasco, desde $220.000.</p>
 </div>
 </section>
 
@@ -81,7 +81,7 @@
 </div>
 </fieldset>
 </div>
-<p class="guia__out" data-guia-out role="status">Las <strong>13</strong> est&aacute;n abajo. Toca una respuesta y la lista se acomoda sola.</p>
+<p class="guia__out" data-guia-out role="status">Toca una respuesta y la lista de abajo se acomoda sola.</p>
 </div>
 </div>
 </section>
@@ -99,9 +99,9 @@
 <input id="buscar" type="search" class="input" placeholder="Chanel, Invictus, Dior…" autocomplete="off">
 </div>
 <div class="tools__filters" role="group" aria-label="Filtrar por línea">
-<button type="button" class="chip is-on" data-filtro="todas" aria-pressed="true">Todas <span class="num">13</span></button>
-<button type="button" class="chip" data-filtro="caballeros" aria-pressed="false">Caballeros <span class="num">7</span></button>
-<button type="button" class="chip" data-filtro="reinas" aria-pressed="false">Reinas <span class="num">6</span></button>
+<button type="button" class="chip is-on" data-filtro="todas" aria-pressed="true">Todas</button>
+<button type="button" class="chip" data-filtro="caballeros" aria-pressed="false">Caballeros</button>
+<button type="button" class="chip" data-filtro="reinas" aria-pressed="false">Reinas</button>
 </div>
 </div>
 
@@ -406,7 +406,7 @@
 <div class="pie__rows">
 <p class="pie__row"><span class="pie__k">WhatsApp</span> <a href="https://wa.me/573105558024">+57 310 555 8024</a></p>
 <p class="pie__row"><span class="pie__k">Precios</span> en pesos colombianos, por frasco</p>
-<p class="pie__row"><span class="pie__k">Catálogo</span> 13 referencias, 7 de caballero y 6 de dama</p>
+<p class="pie__row"><span class="pie__k">Catálogo</span> lociones para dama y caballero</p>
 <p class="pie__row"><span class="pie__k">Lociones</span> originales, en su frasco</p>
 </div>
 <p class="pie__legal">Las marcas nombradas pertenecen a sus dueños. Esta es una página de venta independiente.</p>
@@ -647,15 +647,14 @@
     if (!out) return;
     var puesto = guia.quien || guia.ocasion || guia.familia;
     if (!puesto) {
-      out.innerHTML = "Las <strong>13</strong> están abajo. "
-        + "Toca una respuesta y la lista se acomoda sola.";
+      out.innerHTML = "Toca una respuesta y la lista de abajo se acomoda sola.";
       return;
     }
     if (vistos === 0) {
       out.innerHTML = "Con eso no me queda ninguna. "
         + "Cambia una respuesta, o escríbeme y te la consigo.";
     } else if (vistos === 1) {
-      out.innerHTML = "Te queda <strong>1</strong>. "
+      out.innerHTML = "Te queda una. "
         + '<a class="guia__ir" href="#catalogo">Verla</a>';
     } else {
       out.innerHTML = "Te quedan <strong>" + vistos + "</strong>. "
