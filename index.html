@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siempreviva · Lociones originales</title>
+<meta name="description" content="Siempreviva: catálogo de lociones originales para dama y caballero. Marca las que quieras y el pedido llega por WhatsApp.">
+<meta name="theme-color" content="#fdfbfd">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Siempreviva · Lociones originales">
+<meta property="og:description" content="El aroma que no se marchita. Marca las que quieras y te llegan a mi WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Archivo:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tienda.css">
+</head>
+<body>
+<a class="skip" href="#catalogo">Ir al catálogo</a>
+
+<header class="nav">
+<div class="nav__pill">
+<a class="marca" href="#top"><svg class="sello" viewBox="4 0 24 32" aria-hidden="true" focusable="false"><path class="sello__frasco" d="M14.2 12.4h3.6v3.4l3.1 1.9a4 4 0 0 1 1.9 3.4v6.5a2.4 2.4 0 0 1-2.4 2.4h-8.8a2.4 2.4 0 0 1-2.4-2.4v-6.5a4 4 0 0 1 1.9-3.4l3.1-1.9z"/><g class="sello__flor"><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z"/><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z" transform="rotate(72 16 7.6)"/><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z" transform="rotate(144 16 7.6)"/><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z" transform="rotate(216 16 7.6)"/><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z" transform="rotate(288 16 7.6)"/></g><circle class="sello__ojo" cx="16" cy="7.6" r="1.5"/></svg><span class="marca__texto"><span class="marca__n">Siempreviva</span><span class="marca__t">Lociones originales</span></span></a>
+<a class="nav__link" href="#catalogo">Catálogo</a>
+<a class="nav__link nav__link--wide" href="#comparativo">Comparativo</a>
+<a class="nav__link" href="#pedido">Mi pedido <span class="nav__count num" data-count>0</span></a>
+</div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+<div class="container">
+<div class="hero__head">
+<div class="hero__say">
+<h1 class="hero__title">El aroma que<br>no se marchita</h1>
+<p class="lead">Lociones originales, de esas que hacen que te pregunten qu&eacute; te echaste.</p>
+<div class="hero__acts">
+<a class="btn btn--ir" href="#catalogo">Ver las 13 lociones</a>
+</div>
+</div>
+</div>
+
+<p class="hero__note">Marca las que te gusten y el bot&oacute;n verde me las manda por WhatsApp. Trece referencias desde $220.000, precios por frasco.</p>
+</div>
+</section>
+
+<section class="sec sec--guia" id="encuentra">
+<div class="container">
+<div class="guia">
+<div class="guia__head">
+<h2>&iquest;Cu&aacute;l es la tuya?</h2>
+<p class="lead">Tres toques y te dejo en pantalla solo las que te sirven.</p>
+</div>
+<div class="guia__preguntas">
+<fieldset class="g">
+<legend class="g__q">Es para</legend>
+<div class="g__ops">
+<button type="button" class="g__op is-on" data-g="quien" data-v="" aria-pressed="true">Cualquiera</button>
+<button type="button" class="g__op" data-g="quien" data-v="caballeros" aria-pressed="false">&Eacute;l</button>
+<button type="button" class="g__op" data-g="quien" data-v="reinas" aria-pressed="false">Ella</button>
+</div>
+</fieldset>
+<fieldset class="g">
+<legend class="g__q">Para usarla</legend>
+<div class="g__ops">
+<button type="button" class="g__op is-on" data-g="ocasion" data-v="" aria-pressed="true">Cuando sea</button>
+<button type="button" class="g__op" data-g="ocasion" data-v="dia" aria-pressed="false">De d&iacute;a</button>
+<button type="button" class="g__op" data-g="ocasion" data-v="noche" aria-pressed="false">De noche</button>
+<button type="button" class="g__op" data-g="ocasion" data-v="siempre" aria-pressed="false">Para todo</button>
+</div>
+</fieldset>
+<fieldset class="g">
+<legend class="g__q">Que huela</legend>
+<div class="g__ops">
+<button type="button" class="g__op is-on" data-g="familia" data-v="" aria-pressed="true">Como sea</button>
+<button type="button" class="g__op" data-g="familia" data-v="dulce" aria-pressed="false">Dulce</button>
+<button type="button" class="g__op" data-g="familia" data-v="fresca" aria-pressed="false">Fresca</button>
+<button type="button" class="g__op" data-g="familia" data-v="amaderada" aria-pressed="false">Amaderada</button>
+<button type="button" class="g__op" data-g="familia" data-v="floral" aria-pressed="false">Floral</button>
+</div>
+</fieldset>
+</div>
+<p class="guia__out" data-guia-out role="status">Las <strong>13</strong> est&aacute;n abajo. Toca una respuesta y la lista se acomoda sola.</p>
+</div>
+</div>
+</section>
+
+<section class="sec sec--cat" id="catalogo">
+<div class="container">
+<div class="sec__head">
+<h2>El catálogo</h2>
+<p class="lead">Toca <span class="ink">Agregar</span> en cada una que quieras llevar.</p>
+</div>
+
+<div class="tools">
+<div class="tools__search">
+<label class="tools__label" for="buscar">Buscar</label>
+<input id="buscar" type="search" class="input" placeholder="Chanel, Invictus, Dior…" autocomplete="off">
+</div>
+<div class="tools__filters" role="group" aria-label="Filtrar por línea">
+<button type="button" class="chip is-on" data-filtro="todas" aria-pressed="true">Todas <span class="num">13</span></button>
+<button type="button" class="chip" data-filtro="caballeros" aria-pressed="false">Caballeros <span class="num">7</span></button>
+<button type="button" class="chip" data-filtro="reinas" aria-pressed="false">Reinas <span class="num">6</span></button>
+</div>
+</div>
+
+<div class="grid" id="grid">
+<article class="card" id="card-bleu-de-chanel" data-card="bleu-de-chanel" data-cat="caballeros" data-nombre="bleu de chanel parfum chanel caballeros" data-precio="280000" data-label="Bleu de Chanel Parfum" data-ocasion="dia noche siempre" data-familia="fresca amaderada">
+<figure class="card__shot"><img src="fotos/bleu-de-chanel.webp" alt="Frasco de Bleu de Chanel Parfum" loading="eager" fetchpriority="high" width="591" height="422"></figure>
+<div class="card__body">
+<h3 class="card__name">Bleu de Chanel Parfum</h3>
+<p class="card__meta"><span class="card__brand">Chanel</span><span class="card__ml">100 ml</span></p>
+<p class="card__price num">$280.000</p>
+<p class="card__notes">Cítrico y amaderado, con un toque especiado y una base ligeramente ahumada.</p>
+
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="bleu-de-chanel"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="bleu-de-chanel" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de Bleu de Chanel Parfum">&minus;</button>
+<output class="stepper__n num" data-qty="bleu-de-chanel" aria-label="Cantidad de Bleu de Chanel Parfum">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de Bleu de Chanel Parfum">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-1-million-lucky" data-card="1-million-lucky" data-cat="caballeros" data-nombre="1 million lucky paco rabanne caballeros" data-precio="240000" data-label="1 Million Lucky" data-ocasion="noche" data-familia="dulce amaderada">
+<figure class="card__shot"><img src="fotos/1-million-lucky.webp" alt="Frasco de 1 Million Lucky" loading="eager" width="739" height="698"></figure>
+<div class="card__body">
+<h3 class="card__name">1 Million Lucky</h3>
+<p class="card__meta"><span class="card__brand">Paco Rabanne</span><span class="card__ml">100 ml</span></p>
+<p class="card__price num">$240.000</p>
+<p class="card__notes">Dulce y cálido, con una nota de avellana muy distintiva sobre fondo amaderado.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> salidas nocturnas, clima fresco</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="1-million-lucky"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="1-million-lucky" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de 1 Million Lucky">&minus;</button>
+<output class="stepper__n num" data-qty="1-million-lucky" aria-label="Cantidad de 1 Million Lucky">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de 1 Million Lucky">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-invictus-intense" data-card="invictus-intense" data-cat="caballeros" data-nombre="invictus intense paco rabanne caballeros" data-precio="240000" data-label="Invictus Intense" data-ocasion="noche" data-familia="amaderada">
+<figure class="card__shot"><img src="fotos/invictus-intense.webp" alt="Frasco de Invictus Intense" loading="eager" width="627" height="437"></figure>
+<div class="card__body">
+<h3 class="card__name">Invictus Intense</h3>
+<p class="card__meta"><span class="card__brand">Paco Rabanne</span><span class="card__ml">100 ml</span></p>
+<p class="card__price num">$240.000</p>
+<p class="card__notes">Pimienta negra y flor de azahar; con el tiempo, ámbar y una nota de whisky.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> salidas nocturnas</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="invictus-intense"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="invictus-intense" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de Invictus Intense">&minus;</button>
+<output class="stepper__n num" data-qty="invictus-intense" aria-label="Cantidad de Invictus Intense">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de Invictus Intense">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-pure-xs" data-card="pure-xs" data-cat="caballeros" data-nombre="pure xs paco rabanne caballeros" data-precio="240000" data-label="Pure XS" data-ocasion="noche" data-familia="dulce amaderada">
+<figure class="card__shot"><img src="fotos/pure-xs.webp" alt="Frasco de Pure XS" loading="eager" width="625" height="820"></figure>
+<div class="card__body">
+<h3 class="card__name">Pure XS</h3>
+<p class="card__meta"><span class="card__brand">Paco Rabanne</span><span class="card__ml">100 ml</span></p>
+<p class="card__price num">$240.000</p>
+<p class="card__notes">Jengibre, bergamota y pomelo, con vainilla, canela y cuero.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> eventos sociales, salidas románticas</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="pure-xs"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="pure-xs" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de Pure XS">&minus;</button>
+<output class="stepper__n num" data-qty="pure-xs" aria-label="Cantidad de Pure XS">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de Pure XS">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-hugo-boss-bottled-night" data-card="hugo-boss-bottled-night" data-cat="caballeros" data-nombre="boss bottled night hugo boss caballeros" data-precio="220000" data-label="Boss Bottled Night" data-ocasion="noche" data-familia="amaderada">
+<figure class="card__shot"><img src="fotos/hugo-boss-bottled-night.webp" alt="Frasco de Boss Bottled Night" loading="lazy" width="571" height="650"></figure>
+<div class="card__body">
+<h3 class="card__name">Boss Bottled Night</h3>
+<p class="card__meta"><span class="card__brand">Hugo Boss</span><span class="card__ml">100 ml</span></p>
+<p class="card__price num">$220.000</p>
+<p class="card__notes">Lavanda y abedul, con notas amaderadas y violeta africana.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> cenas, reuniones sociales, salidas nocturnas</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="hugo-boss-bottled-night"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="hugo-boss-bottled-night" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de Boss Bottled Night">&minus;</button>
+<output class="stepper__n num" data-qty="hugo-boss-bottled-night" aria-label="Cantidad de Boss Bottled Night">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de Boss Bottled Night">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-polo-blue" data-card="polo-blue" data-cat="caballeros" data-nombre="polo blue ralph lauren caballeros" data-precio="260000" data-label="Polo Blue" data-ocasion="dia siempre" data-familia="fresca">
+<figure class="card__shot"><img src="fotos/polo-blue.webp" alt="Frasco de Polo Blue" loading="lazy" width="643" height="541"></figure>
+<div class="card__body">
+<h3 class="card__name">Polo Blue</h3>
+<p class="card__meta"><span class="card__brand">Ralph Lauren</span><span class="card__ml">200 ml</span></p>
+<p class="card__price num">$260.000</p>
+<p class="card__notes">Melón y mandarina, con albahaca, salvia y geranio sobre madera.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> trabajo, iglesia, reuniones familiares</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="polo-blue"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="polo-blue" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de Polo Blue">&minus;</button>
+<output class="stepper__n num" data-qty="polo-blue" aria-label="Cantidad de Polo Blue">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de Polo Blue">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-212-vip-black" data-card="212-vip-black" data-cat="caballeros" data-nombre="212 vip black nyc carolina herrera caballeros" data-precio="250000" data-label="212 VIP Black NYC" data-ocasion="noche" data-familia="dulce">
+<figure class="card__shot"><img src="fotos/212-vip-black.webp" alt="Frasco de 212 VIP Black NYC" loading="lazy" width="467" height="516"></figure>
+<div class="card__body">
+<h3 class="card__name">212 VIP Black NYC</h3>
+<p class="card__meta"><span class="card__brand">Carolina Herrera</span><span class="card__ml">100 ml</span></p>
+<p class="card__price num">$250.000</p>
+<p class="card__notes">Absenta, anís e hinojo, con lavanda y vainilla negra.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> cenas, salidas nocturnas, citas románticas</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="212-vip-black"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="212-vip-black" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de 212 VIP Black NYC">&minus;</button>
+<output class="stepper__n num" data-qty="212-vip-black" aria-label="Cantidad de 212 VIP Black NYC">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de 212 VIP Black NYC">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-la-vie-est-belle" data-card="la-vie-est-belle" data-cat="reinas" data-nombre="la vie est belle lancôme reinas" data-precio="260000" data-label="La Vie Est Belle" data-ocasion="dia noche siempre" data-familia="dulce floral">
+<figure class="card__shot"><img src="fotos/la-vie-est-belle.webp" alt="Frasco de La Vie Est Belle" loading="lazy" width="682" height="538"></figure>
+<div class="card__body">
+<h3 class="card__name">La Vie Est Belle</h3>
+<p class="card__meta"><span class="card__brand">Lancôme</span><span class="card__ml">75 ml</span></p>
+<p class="card__price num">$260.000</p>
+<p class="card__notes">Pera y grosella negra, con praliné, vainilla y flor de azahar.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> uso diario, reuniones familiares, eventos sociales</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="la-vie-est-belle"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="la-vie-est-belle" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de La Vie Est Belle">&minus;</button>
+<output class="stepper__n num" data-qty="la-vie-est-belle" aria-label="Cantidad de La Vie Est Belle">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de La Vie Est Belle">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-212-sexy" data-card="212-sexy" data-cat="reinas" data-nombre="212 sexy carolina herrera reinas" data-precio="260000" data-label="212 Sexy" data-ocasion="noche siempre" data-familia="dulce floral">
+<figure class="card__shot"><img src="fotos/212-sexy.webp" alt="Frasco de 212 Sexy" loading="lazy" width="739" height="551"></figure>
+<div class="card__body">
+<h3 class="card__name">212 Sexy</h3>
+<p class="card__meta"><span class="card__brand">Carolina Herrera</span><span class="card__ml">100 ml</span></p>
+<p class="card__price num">$260.000</p>
+<p class="card__notes">Mandarina, bergamota y pimienta rosa, con vainilla y sándalo.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> citas románticas, salidas nocturnas, eventos especiales</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="212-sexy"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="212-sexy" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de 212 Sexy">&minus;</button>
+<output class="stepper__n num" data-qty="212-sexy" aria-label="Cantidad de 212 Sexy">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de 212 Sexy">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-chance-chanel" data-card="chance-chanel" data-cat="reinas" data-nombre="chance chanel reinas" data-precio="280000" data-label="Chance" data-ocasion="dia noche siempre" data-familia="dulce floral fresca">
+<figure class="card__shot"><img src="fotos/chance-chanel.webp" alt="Frasco de Chance" loading="lazy" width="820" height="816"></figure>
+<div class="card__body">
+<h3 class="card__name">Chance</h3>
+<p class="card__meta"><span class="card__brand">Chanel</span><span class="card__ml">100 ml</span></p>
+<p class="card__price num">$280.000</p>
+<p class="card__notes">Pimienta rosa, jazmín y vainilla. Fresca y sofisticada.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> oficina, iglesia, reuniones especiales, impacto diario</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="chance-chanel"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="chance-chanel" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de Chance">&minus;</button>
+<output class="stepper__n num" data-qty="chance-chanel" aria-label="Cantidad de Chance">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de Chance">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-good-girl" data-card="good-girl" data-cat="reinas" data-nombre="good girl carolina herrera reinas" data-precio="260000" data-label="Good Girl" data-ocasion="noche siempre" data-familia="dulce floral">
+<figure class="card__shot"><img src="fotos/good-girl.webp" alt="Frasco de Good Girl" loading="lazy" width="713" height="820"></figure>
+<div class="card__body">
+<h3 class="card__name">Good Girl</h3>
+<p class="card__meta"><span class="card__brand">Carolina Herrera</span><span class="card__ml">80 ml</span></p>
+<p class="card__price num">$260.000</p>
+<p class="card__notes">Almendra y café, con cacao, vainilla y sándalo.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> cenas, eventos especiales, reuniones de impacto</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="good-girl"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="good-girl" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de Good Girl">&minus;</button>
+<output class="stepper__n num" data-qty="good-girl" aria-label="Cantidad de Good Girl">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de Good Girl">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-olympea" data-card="olympea" data-cat="reinas" data-nombre="olympéa paco rabanne reinas" data-precio="240000" data-label="Olympéa" data-ocasion="noche" data-familia="dulce amaderada">
+<figure class="card__shot"><img src="fotos/olympea.webp" alt="Frasco de Olympéa" loading="lazy" width="540" height="628"></figure>
+<div class="card__body">
+<h3 class="card__name">Olympéa</h3>
+<p class="card__meta"><span class="card__brand">Paco Rabanne</span><span class="card__ml">80 ml</span></p>
+<p class="card__price num">$240.000</p>
+<p class="card__notes">Mandarina verde, jazmín y flor de jengibre, con ámbar y sándalo.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> eventos sociales, cenas, uso diario</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="olympea"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="olympea" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de Olympéa">&minus;</button>
+<output class="stepper__n num" data-qty="olympea" aria-label="Cantidad de Olympéa">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de Olympéa">+</button>
+</div>
+</div>
+</article>
+<article class="card" id="card-miss-dior" data-card="miss-dior" data-cat="reinas" data-nombre="miss dior parfum dior reinas" data-precio="260000" data-label="Miss Dior Parfum" data-ocasion="dia noche siempre" data-familia="floral fresca">
+<figure class="card__shot"><img src="fotos/miss-dior.webp" alt="Frasco de Miss Dior Parfum" loading="lazy" width="812" height="820"></figure>
+<div class="card__body">
+<h3 class="card__name">Miss Dior Parfum</h3>
+<p class="card__meta"><span class="card__brand">Dior</span><span class="card__ml">100 ml</span></p>
+<p class="card__price num">$260.000</p>
+<p class="card__notes">Iris, peonía y lirio de los valles, con vainilla y madera ligera.</p>
+<p class="card__for"><span class="card__forlabel">Para</span> oficina, iglesia, reuniones sociales, bodas y ocasiones especiales</p>
+</div>
+<div class="card__buy">
+<button type="button" class="btn btn--add" data-add="miss-dior"><span class="btn__add">Agregar</span><span class="btn__added">Agregada</span></button>
+<div class="stepper" data-stepper="miss-dior" hidden>
+<button type="button" class="stepper__btn" data-step="-1" aria-label="Quitar una de Miss Dior Parfum">&minus;</button>
+<output class="stepper__n num" data-qty="miss-dior" aria-label="Cantidad de Miss Dior Parfum">1</output>
+<button type="button" class="stepper__btn" data-step="1" aria-label="Agregar otra de Miss Dior Parfum">+</button>
+</div>
+</div>
+</article>
+</div>
+<p class="grid__empty" data-empty hidden>No hay ninguna con ese nombre. Borra la búsqueda para verlas todas.</p>
+</div>
+</section>
+
+<section class="sec sec--comp" id="comparativo">
+<div class="container">
+<div class="sec__head">
+<h2>Cuál va mejor</h2>
+<p class="lead">Todas sirven para todo. Esto es dónde se luce cada una.</p>
+</div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Comparativo de caballeros">
+<table class="t">
+<caption class="t__cap">Caballeros</caption>
+<thead><tr><th scope="col">Fragancia</th><th scope="col">Estilo</th><th scope="col" class="t-col">Oficina</th><th scope="col" class="t-col">Deporte</th><th scope="col" class="t-col">Noche</th><th scope="col" class="t-col">Versatilidad</th></tr></thead>
+<tbody><tr><th scope="row">Bleu de Chanel</th><td class="t-est">Elegante, sofisticada, moderna</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Muy bien</td><td class="t-col t-si">Muy bien</td><td class="t-col t-si">Ideal</td></tr><tr><th scope="row">1 Million Lucky</th><td class="t-est">Dulce, llamativa, moderna</td><td class="t-col t-no">Se puede</td><td class="t-col t-no">Se puede</td><td class="t-col t-si">Muy bien</td><td class="t-col t-no">Se puede</td></tr><tr><th scope="row">Invictus Intense</th><td class="t-est">Potente, deportiva, seductora</td><td class="t-col t-no">Se puede</td><td class="t-col t-ok">Bien</td><td class="t-col t-si">Ideal</td><td class="t-col t-ok">Bien</td></tr><tr><th scope="row">Pure XS</th><td class="t-est">Dulce, sensual, especiada</td><td class="t-col t-no">Se puede</td><td class="t-col t-no">Se puede</td><td class="t-col t-si">Ideal</td><td class="t-col t-no">Se puede</td></tr><tr><th scope="row">Boss Bottled Night</th><td class="t-est">Elegante, discreta, nocturna</td><td class="t-col t-ok">Bien</td><td class="t-col t-no">Se puede</td><td class="t-col t-si">Muy bien</td><td class="t-col t-ok">Bien</td></tr><tr><th scope="row">Polo Blue</th><td class="t-est">Fresca, deportiva, limpia</td><td class="t-col t-si">Muy bien</td><td class="t-col t-si">Ideal</td><td class="t-col t-ok">Bien</td><td class="t-col t-si">Muy bien</td></tr><tr><th scope="row">212 VIP Black</th><td class="t-est">Moderna, seductora, juvenil-adulta</td><td class="t-col t-no">Se puede</td><td class="t-col t-no">Se puede</td><td class="t-col t-si">Ideal</td><td class="t-col t-ok">Bien</td></tr></tbody>
+</table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Comparativo de reinas">
+<table class="t">
+<caption class="t__cap">Reinas</caption>
+<thead><tr><th scope="col">Fragancia</th><th scope="col">Estilo</th><th scope="col" class="t-col">Día</th><th scope="col" class="t-col">Noche</th><th scope="col" class="t-col">Duración</th><th scope="col" class="t-col">Versatilidad</th></tr></thead>
+<tbody><tr><th scope="row">La Vie Est Belle</th><td class="t-est">Dulce y elegante</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Muy bien</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Ideal</td></tr><tr><th scope="row">212 Sexy</th><td class="t-est">Cálida y seductora</td><td class="t-col t-ok">Bien</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Muy bien</td><td class="t-col t-si">Muy bien</td></tr><tr><th scope="row">Chance</th><td class="t-est">Elegante y refinada</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Muy bien</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Ideal</td></tr><tr><th scope="row">Good Girl</th><td class="t-est">Sensual y moderna</td><td class="t-col t-ok">Bien</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Muy bien</td></tr><tr><th scope="row">Olympéa</th><td class="t-est">Poderosa y sensual</td><td class="t-col t-ok">Bien</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Ideal</td><td class="t-col t-ok">Bien</td></tr><tr><th scope="row">Miss Dior</th><td class="t-est">Romántica y sofisticada</td><td class="t-col t-si">Ideal</td><td class="t-col t-si">Muy bien</td><td class="t-col t-si">Muy bien</td><td class="t-col t-si">Ideal</td></tr></tbody>
+</table></div>
+</div>
+</section>
+
+<section class="sec sec--como">
+<div class="container">
+<div class="sec__head">
+<h2>Cómo se pide</h2>
+</div>
+<ol class="pasos">
+<li class="paso"><h3>Marca las que quieras</h3><p>Agrega desde el catálogo y sube o baja la cantidad con los botones.</p></li>
+<li class="paso"><h3>Mira el total</h3><p>La barra de abajo lleva la cuenta mientras escoges.</p></li>
+<li class="paso"><h3>Envía por WhatsApp</h3><p>El botón abre el chat conmigo con tu lista ya escrita. Ahí me cuentas y cuadramos.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="sec sec--pedido" id="pedido">
+<div class="container">
+<div class="pedido__wrap">
+<div class="pedido__say">
+<h2 class="pedido__title">Tu pedido</h2>
+<p class="lead">Esto es lo que llevas. Rev&iacute;salo con calma antes de envi&aacute;rmelo.</p>
+</div>
+<div class="pedido">
+<ul class="pedido__list" data-cart-list>
+<li class="pedido__none" data-cart-none>Todavía no has marcado ninguna. Vuelve al <a href="#catalogo">catálogo</a> y agrega las que quieras.</li>
+</ul>
+<p class="pedido__total"><span class="pedido__totallabel">Total</span> <span class="pedido__sum num" data-total>$0</span></p>
+<p class="pedido__fine">El botón verde de abajo abre WhatsApp con esta lista ya escrita. Tú la revisas antes de enviarla.</p>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="pie">
+<div class="container">
+<a class="marca marca--pie" href="#top"><svg class="sello" viewBox="4 0 24 32" aria-hidden="true" focusable="false"><path class="sello__frasco" d="M14.2 12.4h3.6v3.4l3.1 1.9a4 4 0 0 1 1.9 3.4v6.5a2.4 2.4 0 0 1-2.4 2.4h-8.8a2.4 2.4 0 0 1-2.4-2.4v-6.5a4 4 0 0 1 1.9-3.4l3.1-1.9z"/><g class="sello__flor"><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z"/><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z" transform="rotate(72 16 7.6)"/><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z" transform="rotate(144 16 7.6)"/><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z" transform="rotate(216 16 7.6)"/><path d="M16 7.9C13.6 7.3 12.9 4.9 14.3 3.2C15.3 2.1 16.7 2.1 17.7 3.2C19.1 4.9 18.4 7.3 16 7.9Z" transform="rotate(288 16 7.6)"/></g><circle class="sello__ojo" cx="16" cy="7.6" r="1.5"/></svg><span class="marca__texto"><span class="marca__n">Siempreviva</span><span class="marca__t">Lociones originales</span></span></a>
+<p class="pie__say">Siempreviva, como la flor del amaranto: conserva su color al secarse.</p>
+<div class="pie__rows">
+<p class="pie__row"><span class="pie__k">WhatsApp</span> <a href="https://wa.me/573105558024">+57 310 555 8024</a></p>
+<p class="pie__row"><span class="pie__k">Precios</span> en pesos colombianos, por frasco</p>
+<p class="pie__row"><span class="pie__k">Catálogo</span> 13 referencias, 7 de caballero y 6 de dama</p>
+<p class="pie__row"><span class="pie__k">Lociones</span> originales, en su frasco</p>
+</div>
+<p class="pie__legal">Las marcas nombradas pertenecen a sus dueños. Esta es una página de venta independiente.</p>
+</div>
+</footer>
+
+<div class="bar" data-bar>
+<div class="bar__in">
+<div class="bar__left">
+<span class="bar__thumbs" data-thumbs aria-hidden="true"></span>
+<p class="bar__sum"><span class="bar__n num" data-count>0</span> <span class="bar__word" data-word>lociones</span> <span class="bar__total num" data-total>$0</span></p>
+</div>
+<a class="btn btn--wa" href="https://wa.me/573105558024" data-wa><svg class="wa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.26-8.24Zm-2.6 4.3c-.14 0-.36.05-.55.26-.19.21-.73.71-.73 1.73s.74 2 .85 2.14c.1.14 1.45 2.21 3.5 3.1.49.21.87.34 1.17.43.49.16.94.14 1.29.08.4-.06 1.21-.49 1.38-.97.17-.48.17-.89.12-.97-.05-.09-.19-.14-.4-.24-.21-.1-1.21-.6-1.4-.67-.19-.07-.33-.1-.47.1-.14.21-.53.67-.65.81-.12.14-.24.16-.44.05-.21-.1-.88-.32-1.67-1.03a6.2 6.2 0 0 1-1.15-1.43c-.12-.21-.01-.32.09-.42.1-.1.21-.24.31-.36.1-.12.14-.21.21-.35.07-.14.03-.26-.02-.36-.05-.1-.46-1.11-.63-1.52-.16-.4-.33-.34-.46-.35h-.39Z"/></svg><span data-wa-label>Pedir por WhatsApp</span></a>
+</div>
+</div>
+
+<script>
+(function () {
+  var DATOS = {"bleu-de-chanel": {"n": "Bleu de Chanel Parfum", "m": "Chanel", "ml": "100 ml", "p": 280000}, "1-million-lucky": {"n": "1 Million Lucky", "m": "Paco Rabanne", "ml": "100 ml", "p": 240000}, "invictus-intense": {"n": "Invictus Intense", "m": "Paco Rabanne", "ml": "100 ml", "p": 240000}, "pure-xs": {"n": "Pure XS", "m": "Paco Rabanne", "ml": "100 ml", "p": 240000}, "hugo-boss-bottled-night": {"n": "Boss Bottled Night", "m": "Hugo Boss", "ml": "100 ml", "p": 220000}, "polo-blue": {"n": "Polo Blue", "m": "Ralph Lauren", "ml": "200 ml", "p": 260000}, "212-vip-black": {"n": "212 VIP Black NYC", "m": "Carolina Herrera", "ml": "100 ml", "p": 250000}, "la-vie-est-belle": {"n": "La Vie Est Belle", "m": "Lancôme", "ml": "75 ml", "p": 260000}, "212-sexy": {"n": "212 Sexy", "m": "Carolina Herrera", "ml": "100 ml", "p": 260000}, "chance-chanel": {"n": "Chance", "m": "Chanel", "ml": "100 ml", "p": 280000}, "good-girl": {"n": "Good Girl", "m": "Carolina Herrera", "ml": "80 ml", "p": 260000}, "olympea": {"n": "Olympéa", "m": "Paco Rabanne", "ml": "80 ml", "p": 240000}, "miss-dior": {"n": "Miss Dior Parfum", "m": "Dior", "ml": "100 ml", "p": 260000}};
+  var TEL = "573105558024";
+  var cart = Object.create(null);
+
+  function money(n) {
+    return "$" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  }
+  function items() { return Object.keys(cart).filter(function (k) { return cart[k] > 0; }); }
+  function unidades() {
+    return items().reduce(function (a, k) { return a + cart[k]; }, 0);
+  }
+  function total() {
+    return items().reduce(function (a, k) { return a + cart[k] * DATOS[k].p; }, 0);
+  }
+
+  function mensaje() {
+    var ks = items();
+    if (!ks.length) {
+      return "Hola! Vi el catalogo de Siempreviva. Ayudame a escoger una locion, por favor.";
+    }
+    var t = "Hola! Vi el catalogo de Siempreviva y me gustaron estas:\n\n";
+    ks.forEach(function (k, i) {
+      var d = DATOS[k];
+      t += (i + 1) + ". " + d.n + " - " + d.m + " " + d.ml
+         + " x" + cart[k] + " - " + money(cart[k] * d.p) + "\n";
+    });
+    t += "\nTotal: " + money(total()) + "\n\nMe cuentas como hacemos.";
+    return t;
+  }
+
+  var SINMOVER = window.matchMedia
+    ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+
+  function pintaThumbs(ks, nuevo) {
+    var caja = document.querySelector("[data-thumbs]");
+    if (!caja) return;
+    var tope = 4;
+    var muestra = ks.slice(0, tope), quedan = Object.create(null);
+    muestra.forEach(function (k) { quedan[k] = 1; });
+    Array.prototype.slice.call(caja.children).forEach(function (e) {
+      var k = e.getAttribute("data-th");
+      if (k && !quedan[k]) caja.removeChild(e);
+    });
+    var mas = caja.querySelector("[data-th-mas]");
+    muestra.forEach(function (k) {
+      if (caja.querySelector('[data-th="' + k + '"]')) return;
+      var e = document.createElement("span");
+      e.className = k === nuevo ? "th is-fly" : "th";
+      e.setAttribute("data-th", k);
+      var im = document.createElement("img");
+      im.src = "fotos/" + k + ".webp";
+      im.alt = "";
+      e.appendChild(im);
+      caja.insertBefore(e, mas || null);
+    });
+    var sobran = ks.length - muestra.length;
+    if (sobran > 0) {
+      if (!mas) {
+        mas = document.createElement("span");
+        mas.className = "th th--mas";
+        mas.setAttribute("data-th-mas", "");
+        caja.appendChild(mas);
+      }
+      mas.textContent = "+" + sobran;
+    } else if (mas) {
+      caja.removeChild(mas);
+    }
+  }
+
+  function aterriza(k) {
+    var th = document.querySelector('[data-th="' + k + '"]');
+    if (th) th.classList.remove("is-fly");
+  }
+
+  // al agregar, el frasco se va volando a la barra del pedido
+  function vuela(card, k) {
+    if (SINMOVER && SINMOVER.matches) return false;
+    if (!card || typeof document.body.animate !== "function") return false;
+    var foto = card.querySelector("img");
+    var destino = document.querySelector('[data-th="' + k + '"]')
+      || document.querySelector("[data-th-mas]")
+      || document.querySelector("[data-bar] .bar__n");
+    if (!foto || !destino) return false;
+    var a = foto.getBoundingClientRect(), b = destino.getBoundingClientRect();
+    var ancho = destino.offsetWidth || 40;
+    if (!a.width || !b.width) return false;
+    var lado = 88;
+    var clon = document.createElement("div");
+    clon.className = "vuelo";
+    clon.style.width = lado + "px";
+    clon.style.height = lado + "px";
+    clon.style.left = Math.round(a.left + a.width / 2 - lado / 2) + "px";
+    clon.style.top = Math.round(a.top + a.height / 2 - lado / 2) + "px";
+    var copia = document.createElement("img");
+    copia.src = foto.currentSrc || foto.src;
+    copia.alt = "";
+    clon.appendChild(copia);
+    document.body.appendChild(clon);
+
+    var dx = (b.left + b.width / 2) - (a.left + a.width / 2);
+    var dy = (b.top + b.height / 2) - (a.top + a.height / 2);
+    var fin = Math.max(0.1, ancho / lado);
+    var hecho = false;
+    function limpia() {
+      if (hecho) return;
+      hecho = true;
+      if (clon.parentNode) clon.parentNode.removeChild(clon);
+      aterriza(k);
+    }
+    var an = clon.animate([
+      { transform: "translate(0px, 0px) scale(1)", opacity: 0.96 },
+      { transform: "translate(" + Math.round(dx * 0.5) + "px, "
+          + Math.round(dy * 0.36 - 54) + "px) scale(0.7)",
+        opacity: 1, offset: 0.52 },
+      { transform: "translate(" + Math.round(dx) + "px, " + Math.round(dy)
+          + "px) scale(" + fin.toFixed(3) + ")", opacity: 0.15 }
+    ], { duration: 620, easing: "cubic-bezier(0.32, 0, 0.3, 1)" });
+    an.onfinish = limpia;
+    an.oncancel = limpia;
+    setTimeout(limpia, 1400);
+    return true;
+  }
+
+  function pinta(nuevo) {
+    var n = unidades(), tt = total(), ks = items();
+
+    document.querySelectorAll("[data-count]").forEach(function (e) { e.textContent = n; });
+    document.querySelectorAll("[data-total]").forEach(function (e) { e.textContent = money(tt); });
+    var w = document.querySelector("[data-word]");
+    if (w) w.textContent = n === 1 ? "loción" : "lociones";
+
+    var bar = document.querySelector("[data-bar]");
+    if (bar) bar.classList.toggle("is-on", n > 0);
+    pintaThumbs(ks, nuevo);
+
+    var url = "https://wa.me/" + TEL + "?text=" + encodeURIComponent(mensaje());
+    document.querySelectorAll("[data-wa]").forEach(function (a) { a.href = url; });
+    document.querySelectorAll("[data-wa-label]").forEach(function (e) {
+      e.textContent = n > 0 ? "Pedir por WhatsApp" : "Escribir por WhatsApp";
+    });
+
+    document.querySelectorAll("[data-card]").forEach(function (c) {
+      var k = c.dataset.card, on = cart[k] > 0;
+      c.classList.toggle("is-on", on);
+      var b = c.querySelector("[data-add]");
+      if (b) b.setAttribute("aria-pressed", on ? "true" : "false");
+      var s = c.querySelector("[data-stepper]");
+      if (s) s.hidden = !on;
+      var q = c.querySelector("[data-qty]");
+      if (q) q.textContent = cart[k] || 1;
+    });
+    document.querySelectorAll("[data-idx]").forEach(function (r) {
+      r.classList.toggle("is-on", cart[r.dataset.idx] > 0);
+    });
+
+    var lista = document.querySelector("[data-cart-list]");
+    if (lista) {
+      lista.querySelectorAll("[data-line]").forEach(function (e) { e.remove(); });
+      var none = lista.querySelector("[data-cart-none]");
+      if (none) none.hidden = ks.length > 0;
+      ks.forEach(function (k) {
+        var d = DATOS[k], li = document.createElement("li");
+        li.className = "pedido__line";
+        li.setAttribute("data-line", "");
+        li.innerHTML = '<span class="pedido__n">' + d.n + '</span>'
+          + '<span class="pedido__q num">x' + cart[k] + '</span>'
+          + '<span class="pedido__p num">' + money(cart[k] * d.p) + '</span>';
+        lista.appendChild(li);
+      });
+    }
+  }
+
+  document.addEventListener("click", function (ev) {
+    var add = ev.target.closest("[data-add]");
+    if (add) {
+      var k = add.dataset.add;
+      var poner = !(cart[k] > 0);
+      cart[k] = poner ? 1 : 0;
+      pinta(poner ? k : "");
+      if (poner && !vuela(add.closest("[data-card]"), k)) aterriza(k);
+      return;
+    }
+    var st = ev.target.closest("[data-step]");
+    if (st) {
+      var box = st.closest("[data-stepper]"), key = box.dataset.stepper;
+      var d = parseInt(st.dataset.step, 10);
+      cart[key] = Math.max(0, Math.min(99, (cart[key] || 0) + d));
+      pinta();
+    }
+  });
+
+  var grid = document.getElementById("grid");
+  var buscar = document.getElementById("buscar");
+  var filtro = "todas";
+
+  var guia = { quien: "", ocasion: "", familia: "" };
+
+  function filtra() {
+    var q = (buscar.value || "").trim().toLowerCase();
+    var vistos = 0;
+    document.querySelectorAll("[data-card]").forEach(function (c) {
+      var okCat = filtro === "todas" || c.dataset.cat === filtro;
+      var okQ = !q || c.dataset.nombre.indexOf(q) !== -1;
+      var okQuien = !guia.quien || c.dataset.cat === guia.quien;
+      var okOca = !guia.ocasion
+        || (" " + c.dataset.ocasion + " ").indexOf(" " + guia.ocasion + " ") !== -1;
+      var okFam = !guia.familia
+        || (" " + c.dataset.familia + " ").indexOf(" " + guia.familia + " ") !== -1;
+      var ok = okCat && okQ && okQuien && okOca && okFam;
+      c.hidden = !ok;
+      if (ok) vistos++;
+    });
+    var vacio = document.querySelector("[data-empty]");
+    if (vacio) vacio.hidden = vistos > 0;
+    pintaGuia(vistos);
+  }
+
+  function pintaGuia(vistos) {
+    var out = document.querySelector("[data-guia-out]");
+    if (!out) return;
+    var puesto = guia.quien || guia.ocasion || guia.familia;
+    if (!puesto) {
+      out.innerHTML = "Las <strong>13</strong> están abajo. "
+        + "Toca una respuesta y la lista se acomoda sola.";
+      return;
+    }
+    if (vistos === 0) {
+      out.innerHTML = "Con eso no me queda ninguna. "
+        + "Cambia una respuesta, o escríbeme y te la consigo.";
+    } else if (vistos === 1) {
+      out.innerHTML = "Te queda <strong>1</strong>. "
+        + '<a class="guia__ir" href="#catalogo">Verla</a>';
+    } else {
+      out.innerHTML = "Te quedan <strong>" + vistos + "</strong>. "
+        + '<a class="guia__ir" href="#catalogo">Verlas</a>';
+    }
+  }
+
+  document.querySelectorAll("[data-g]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var grupo = b.dataset.g;
+      guia[grupo] = b.dataset.v;
+      document.querySelectorAll('[data-g="' + grupo + '"]').forEach(function (o) {
+        var on = o === b;
+        o.classList.toggle("is-on", on);
+        o.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      if (guia.quien) {
+        filtro = guia.quien;
+      }
+      document.querySelectorAll("[data-filtro]").forEach(function (o) {
+        var on = o.dataset.filtro === (guia.quien || "todas");
+        o.classList.toggle("is-on", on);
+        o.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      if (!guia.quien) { filtro = "todas"; }
+      filtra();
+    });
+  });
+
+  if (buscar) buscar.addEventListener("input", filtra);
+  document.querySelectorAll("[data-filtro]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      filtro = b.dataset.filtro;
+      guia.quien = filtro === "todas" ? "" : filtro;
+      document.querySelectorAll('[data-g="quien"]').forEach(function (o) {
+        var on = o.dataset.v === guia.quien;
+        o.classList.toggle("is-on", on);
+        o.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      document.querySelectorAll("[data-filtro]").forEach(function (o) {
+        var on = o === b;
+        o.classList.toggle("is-on", on);
+        o.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      filtra();
+    });
+  });
+
+  pinta();
+})();
+</script>
+</body>
+</html>
