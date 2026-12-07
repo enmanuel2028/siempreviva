@@ -154,8 +154,7 @@ body { padding-bottom: calc(var(--bar-h) + var(--space-md)); }
 /* ---------- entrada ---------- */
 .hero { padding-block: var(--space-3xl) var(--space-2xl); }
 .hero__head {
-  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-  gap: var(--space-xl); align-items: end;
+  display: grid; gap: var(--space-xl); align-items: end;
   padding-bottom: var(--space-2xl);
   border-bottom: var(--rule-hair) solid var(--color-rule);
 }
@@ -166,19 +165,6 @@ body { padding-bottom: calc(var(--bar-h) + var(--space-md)); }
 .hero__say { display: grid; gap: var(--space-lg); padding-bottom: var(--space-xs); }
 .hero__say .lead { font-size: var(--text-lead); color: var(--color-ink-2); }
 .hero__acts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-lg); }
-.hero__sello {
-  position: relative; display: grid; place-items: center;
-  padding: var(--space-2xl); justify-self: center;
-}
-.hero__sello::before {
-  content: ""; position: absolute; inset: 0; border-radius: 50%;
-  background: radial-gradient(closest-side,
-    color-mix(in oklab, var(--color-ink) 7%, transparent),
-    transparent 78%);
-}
-.hero__sello .sello { position: relative; width: 176px; height: 234px; }
-.hero__sello .sello__frasco { stroke-width: 0.62; }
-
 .hero__note {
   margin-top: var(--space-lg);
   font: 400 var(--text-sm) var(--font-body); color: var(--color-muted);
@@ -534,9 +520,6 @@ button:disabled, .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed;
   .hero { padding-block: var(--space-2xl) var(--space-xl); }
   .hero__head { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); align-items: start; padding-bottom: var(--space-xl); }
   .hero__title { max-width: none; }
-  .hero__sello { justify-self: start; padding: var(--space-lg); }
-  .hero__sello .sello { width: 120px; height: 160px; }
-  .hero__sello .sello__frasco { stroke-width: 0.6; }
   .guia__preguntas { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
   .pasos { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
   .pedido { padding: var(--space-xl); }
@@ -551,9 +534,6 @@ button:disabled, .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed;
   .hero__say { gap: var(--space-md); }
   .hero__acts { gap: var(--space-md); }
   .hero__note { margin-top: var(--space-md); }
-  .hero__sello { justify-self: center; }
-  .hero__sello .sello { width: 96px; height: 128px; }
-  .hero__sello .sello__frasco { stroke-width: 0.75; }
   .th { width: 34px; height: 34px; }
   .bar__in { flex-wrap: wrap; row-gap: var(--space-xs); }
   .bar__left { order: 1; width: 100%; gap: var(--space-sm); }
