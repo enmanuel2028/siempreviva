@@ -28,14 +28,14 @@
   --color-muted: oklch(56% 0.012 330);
   --color-rule: oklch(90% 0.008 330);
 
-  --color-amaranto: oklch(52% 0.21 8);
-  --color-amaranto-claro: oklch(72% 0.16 8);
+  --color-amaranto: oklch(44% 0.15 20);
+  --color-amaranto-claro: oklch(80% 0.12 78);
   --color-vino: oklch(26% 0.09 8);
-  --color-accent: oklch(52% 0.21 8);
+  --color-accent: oklch(44% 0.15 20);
   --color-accent-ink: oklch(99% 0.01 330);
-  --color-gold: oklch(52% 0.21 8);
-  --color-slot: oklch(52% 0.21 8);
-  --color-focus: oklch(45% 0.20 8);
+  --color-gold: oklch(80% 0.12 78);
+  --color-slot: oklch(44% 0.15 20);
+  --color-focus: oklch(36% 0.13 20);
 
   --color-wa: oklch(54% 0.15 150);
   --color-wa-2: oklch(47% 0.15 150);
@@ -93,10 +93,10 @@ body { padding-bottom: calc(var(--bar-h) + var(--space-md)); }
 .sello { width: 24px; height: 32px; flex: none; }
 .sello__flor { fill: var(--color-amaranto); }
 .sello__frasco {
-  fill: none; stroke: var(--color-vino);
+  fill: none; stroke: var(--color-ink);
   stroke-width: 1.6; stroke-linejoin: round;
 }
-.sello__ojo { fill: var(--color-vino); }
+.sello__ojo { fill: var(--color-ink); }
 .marca__texto { display: grid; gap: var(--space-3xs); min-width: 0; }
 .marca__n {
   font-family: var(--font-display); font-weight: 600;
@@ -173,7 +173,7 @@ body { padding-bottom: calc(var(--bar-h) + var(--space-md)); }
 .hero__sello::before {
   content: ""; position: absolute; inset: 0; border-radius: 50%;
   background: radial-gradient(closest-side,
-    color-mix(in oklab, var(--color-amaranto) 9%, transparent),
+    color-mix(in oklab, var(--color-ink) 7%, transparent),
     transparent 78%);
 }
 .hero__sello .sello { position: relative; width: 176px; height: 234px; }
@@ -184,7 +184,7 @@ body { padding-bottom: calc(var(--bar-h) + var(--space-md)); }
   font: 400 var(--text-sm) var(--font-body); color: var(--color-muted);
 }
 
-.card:target { box-shadow: 0 0 0 var(--rule-bar) var(--color-amaranto-claro), var(--shadow-lift); }
+.card:target { box-shadow: 0 0 0 var(--rule-bar) var(--color-amaranto), var(--shadow-lift); }
 
 /* ---------- secciones ---------- */
 .sec { padding-block: var(--section-gap-s); }
